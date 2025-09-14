@@ -1,0 +1,64 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+}
+
+textarea {
+    font-size: 1em;
+    margin-right: 10px;
+}
+
+button {
+    margin: 5px;
+    padding: 5px 15px;
+    font-size: 1em;
+}
+
+/* Note row container */
+.note-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+/* Blue note box */
+.note-box {
+    background: #4a7bd1;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    padding: 12px;
+    margin-right: 20px;
+    font-size: 1em;
+    resize: none;
+    width: 350px;
+}
+
+/* Remove button */
+.remove-btn {
+    background: #f58220;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    padding: 6px 12px;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+/* Add button */
+#addBtn {
+    background: #6cb33f;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    padding: 6px 12px;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+/* Time display */
+#saveTime, #loadTime {
+    text-align: right;
+    font-size: 0.9em;
+    margin-bottom: 20px;
+}
